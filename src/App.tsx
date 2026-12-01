@@ -1,12 +1,6 @@
 
-import {
-  IonApp,
-  IonRouterOutlet,
-  setupIonicReact
-} from '@ionic/react';
-import { IonReactRouter } from '@ionic/react-router';
+import { IonApp, setupIonicReact } from '@ionic/react';
 import type { JSX } from 'react';
-import { Navigate, Route, Routes } from 'react-router-dom';
 
 import Home from './pages/Home';
 
@@ -34,14 +28,7 @@ setupIonicReact();
 
 const App = (): JSX.Element => (
   <IonApp>
-    <IonReactRouter basename={import.meta.env.BASE_URL}>
-      <IonRouterOutlet>
-        <Routes>
-          <Route path="/home" element={<Home />} />
-          <Route path="/" element={<Navigate to="/home" replace />} />
-        </Routes>
-      </IonRouterOutlet>
-    </IonReactRouter>
+    <Home />
   </IonApp>
 );
 
