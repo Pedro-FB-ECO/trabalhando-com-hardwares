@@ -1,0 +1,7 @@
+{
+  "name": "trabalhando-com-hardwares",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
